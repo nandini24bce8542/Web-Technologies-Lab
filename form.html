@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Form</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <form>
+        <fieldset>
+            <legend>Student Information Form</legend>
+
+            
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            <br><br>
+
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            <br><br>
+
+            
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="1" max="100" required>
+            <br><br>
+
+           
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label><br>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label><br>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+           
+            <label for="subject">Favourite Subject:</label><br>
+            <select id="subject" name="subject">
+                <option value="Maths">Maths</option>
+                <option value="H&c">History & Civics</option>
+                <option value="GK">General Knowledge</option>
+            </select>
+            <br><br>
+
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
+
