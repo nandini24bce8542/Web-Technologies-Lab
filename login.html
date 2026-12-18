@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  
+  <link rel="stylesheet" href="https://googleapis.com">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    
+    .out
+     {
+        background: linear-gradient(45deg, #00dbde, #fc00ff);
+          width: 100%;
+          max-width: 420px;
+          padding:15px;
+     }
+
+    .login-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      padding: 45px 40px 35px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .login-card h1 {
+      text-align: center;
+      font-size: 32px;
+      font-weight: 700;
+      color: #333333;
+      margin-bottom: 35px;
+    }
+
+    .input-group {
+      margin-bottom: 22px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: #333333;
+      margin-bottom: 6px;
+    }
+
+    .input-wrapper {
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid #d9d9d9;
+      padding-bottom: 8px;
+      transition: border-color 0.3s;
+    }
+
+    .input-wrapper:focus-within {
+      border-bottom-color: #a64bf4;
+    }
+
+    .input-wrapper i {
+      color: #666666;
+      font-size: 16px;
+      margin-right: 12px;
+      width: 18px;
+      text-align: center;
+    }
+
+    .input-wrapper:focus-within i {
+      color: #a64bf4;
+    }
+
+    .input-wrapper input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+      color: #333333;
+    }
+
+    .input-wrapper input::placeholder {
+      color: #adadad;
+    }
+
+    .forgot-password {
+      text-align: right;
+      margin-top: -12px;
+      margin-bottom: 28px;
+    }
+
+    .forgot-password a {
+      font-size: 12px;
+      color: #666666;
+      text-decoration: none;
+    }
+
+    .forgot-password a:hover {
+      color: #a64bf4;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(to right, #00dbde, #fc00ff);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .login-btn:hover {
+      opacity: 0.9;
+    }
+
+    .social-section {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .social-section p {
+      font-size: 13px;
+      color: #666666;
+      margin-bottom: 18px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .social-icons a {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: transform 0.2s ease;
+    }
+
+    .social-icons a i {
+      color: #ffffff;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.08);
+    }
+
+    .facebook {
+      background-color: #3b5998;
+    }
+
+    .twitter {
+      background-color: #1da1f2;
+    }
+
+    .google {
+      background-color: #ea4335;
+    }
+
+    .signup-section {
+      text-align: center;
+      margin-top: 70px;
+    }
+
+    .signup-section p {
+      font-size: 13px;
+      color: #666666;
+      margin-bottom: 10px;
+    }
+
+    .signup-section a {
+      font-size: 13px;
+      font-weight: 600;
+      color: #333333;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .signup-section a:hover {
+      color: #a64bf4;
+    }
+  </style>
+</head>
+<body>
+<div class="out">
+  <div class="login-card">
+    <h1>Login</h1>
+    
+    <form action="#">
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-wrapper">
+          <i class="fa fa-user-o" aria-hidden="true"></i>
+          <input type="text" id="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-wrapper">
+          <i class="fa fa-lock" aria-hidden="true"></i>
+          <input type="password" id="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <div class="forgot-password">
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="login-btn">LOGIN</button>
+    </form>
+
+    <div class="social-section">
+      <p>Or Sign Up Using</p>
+      <div class="social-icons">
+        <a href="#" class="facebook"><i class="fa fa-facebook"></i></a>
+        <a href="#" class="twitter"><i class="fa fa-twitter"></i></a>
+        <a href="#" class="google"><i class="fa fa-google"></i></a>
+      </div>
+    </div>
+
+    <div class="signup-section">
+      <p>Or Sign Up Using</p>
+      <a href="#">SIGN UP</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
